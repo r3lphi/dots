@@ -282,10 +282,7 @@ in
       # })
       eww
       (pkgs.dwmblocks.overrideAttrs (_: {
-        src = fetchGit {
-          url = "https://github.com/LukeSmithxyz/dwmblocks.git";
-        };
-        conf = ./dwmblocks/config.h;
+        src = ./dwmblocks; 
       }))
       lf
       quickshell
